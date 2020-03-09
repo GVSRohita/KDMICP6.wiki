@@ -34,8 +34,19 @@ I worked specifically on the **description** column of this dataset.
 ### LDA_Analysis:
 case - 1:
 No of topics identified: 7
-No of words used:4
+No of words used: 4
 ![Screen Shot 2020-03-08 at 9 10 10 PM](https://user-images.githubusercontent.com/22124420/76177140-44baf500-6181-11ea-8dc6-6373b8c30044.png)
+
+case - 2:
+No of topics identified: 10
+No of words used: 8
+
+case - 3:
+No of topics identified: 5
+No of words used: 4
+![Screen Shot 2020-03-08 at 9 24 53 PM](https://user-images.githubusercontent.com/22124420/76177933-9ebcba00-6183-11ea-9f83-8bcd7e8157ff.png)
+![Screen Shot 2020-03-08 at 9 26 57 PM](https://user-images.githubusercontent.com/22124420/76177936-9fede700-6183-11ea-898d-659bc05fa819.png)
+
 
 
 
