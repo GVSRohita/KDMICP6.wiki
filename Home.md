@@ -4,7 +4,7 @@
 ### Objective:
 The objective of this ICP is to:
 * Find an open source text data and run the source code on this new data with different number of topics and words and show your pyLDAvis visualization.
-* Write down the differences/similaritiesyou observed while running the model on different number of topics and words.
+* Write down the differences/similarities you observed while running the model on different number of topics and words.
 
 ### Introduction:
 LDA is an NLP approach in which we can extract the good topics from the given set of random topics. It extracts the topics from the documents and also allocates which word comes under which topic in the particular document.
@@ -41,11 +41,19 @@ case - 2:
 No of topics identified: 10
 No of words used: 8
 
+![Screen Shot 2020-03-08 at 9 24 53 PM](https://user-images.githubusercontent.com/22124420/76177933-9ebcba00-6183-11ea-9f83-8bcd7e8157ff.png)
+
 case - 3:
 No of topics identified: 5
 No of words used: 4
-![Screen Shot 2020-03-08 at 9 24 53 PM](https://user-images.githubusercontent.com/22124420/76177933-9ebcba00-6183-11ea-9f83-8bcd7e8157ff.png)
 ![Screen Shot 2020-03-08 at 9 26 57 PM](https://user-images.githubusercontent.com/22124420/76177936-9fede700-6183-11ea-898d-659bc05fa819.png)
+
+### Compare/Contrast between 3 cases:
+
+* As the topics increase, they tend to overlap with each other more
+* As the topics decrease, they seem to give a sufficient amount of gap between them
+* So, when we have more topics the overlapping and the relationship between them can be easily found 
+* Whereas, if we have fewer topics, they seem to be more diverse in what that specific topics are about
 
 
 
