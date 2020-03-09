@@ -31,6 +31,11 @@ I worked specifically on the **description** column of this dataset.
 
 ![Screen Shot 2020-03-08 at 9 02 53 PM](https://user-images.githubusercontent.com/22124420/76177084-09b8c180-6181-11ea-8232-f05a6fbd85b9.png)
 
+### LDA_Analysis:
+
+![Screen Shot 2020-03-08 at 9 10 05 PM](https://user-images.githubusercontent.com/22124420/76177139-42f13180-6181-11ea-90e1-94874dc6716f.png)
+
+![Screen Shot 2020-03-08 at 9 10 10 PM](https://user-images.githubusercontent.com/22124420/76177140-44baf500-6181-11ea-8dc6-6373b8c30044.png)
 
 
 
