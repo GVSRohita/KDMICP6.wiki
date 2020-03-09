@@ -27,5 +27,10 @@ I worked specifically on the **description** column of this dataset.
 
 ### Output screenshots:
 
+![Screen Shot 2020-03-08 at 9 02 44 PM](https://user-images.githubusercontent.com/22124420/76177082-07566780-6181-11ea-919e-09bb962c0e6c.png)
+
+![Screen Shot 2020-03-08 at 9 02 53 PM](https://user-images.githubusercontent.com/22124420/76177084-09b8c180-6181-11ea-8232-f05a6fbd85b9.png)
+
+
 
 
